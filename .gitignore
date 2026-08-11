@@ -1,0 +1,42 @@
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+application-local.yml
+application-secret.yml
+*.pem
+*.key
+*.p12
+*.jks
+
+# Java
+target/
+*.class
+*.jar
+*.war
+logs/
+*.log
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/**/node_modules/
+frontend/dist/
+frontend/.pnpm-store/
+
+# Local middleware data
+kafka-logs/
+kafka_2.12-*/
+zookeeper-data/
+generated/
+uploads/
+minio-data/
+mysql-data/
+elasticsearch-data/
+
